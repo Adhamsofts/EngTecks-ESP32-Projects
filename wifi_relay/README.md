@@ -4,7 +4,7 @@ Turn any low-voltage lamp into a WiFi lamp. The board joins your WiFi, runs a sm
 web server on port 80, and a page on your phone switches a relay on or off.
 No cloud, no app, no account, no subscription.
 
-Video: https://youtu.be/PLACEHOLDER
+Video: https://youtu.be/JfuHhhMdIVU
 
 ## What you need
 
